@@ -25,6 +25,9 @@ satori_savebackup.sat
 /ghost/master/satorite.*
 /ghost/master/ssp_shiori_log.txt
 
+# dictionary for development (test keys, stops the network update of this folder)
+/ghost/master/dic_debug.txt
+
 # shells other than master (test shells and the like)
 # To ship another shell, add "!/shell/<name>/" here and add it to scripts/build-release.ps1
 /shell/*/
