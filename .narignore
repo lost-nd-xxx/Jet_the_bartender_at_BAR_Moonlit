@@ -1,0 +1,56 @@
+# Files excluded when creating the .nar (gitignore syntax).
+# Used by SSP and by build-nar.ps1 of ukagaka-developer. .updateignore includes this file.
+# https://ssp.shillest.net/ukadoc/manual/descript_install.html
+
+# git metadata
+.git
+.gitmodules
+
+# needed only by network updates (.updateignore includes it again)
+/delete.txt
+
+# network update files
+updates2.dau
+updates.txt
+
+# runtime data (SATORI writes the save data when the ghost is closed)
+profile/
+satori_savedata.txt
+satori_savedata.sat
+satori_savedata.tmp
+satori_savebackup.txt
+satori_savebackup.sat
+
+# development tools and logs (satorite is the talk tester of SATORI)
+/ghost/master/satorite.*
+/ghost/master/ssp_shiori_log.txt
+
+# shells other than master (test shells and the like)
+# To ship another shell, add "!/shell/<name>/" here and add it to scripts/build-release.ps1
+/shell/*/
+!/shell/master/
+
+# files for developing the ghost with ukagaka-developer (not shipped in the nar or in network updates)
+/AGENTS.md
+/CLAUDE.md
+/GHOST.md
+/.mcp.json
+/.claude/
+/.agents/
+/build/
+
+# files of the repository (git, editor, GitHub); the nar does not need them
+/.github/
+/.gitignore
+/.gitattributes
+/.editorconfig
+/.narignore
+/.updateignore
+
+# balloon images of sstp.ps1 -Balloon, left only when the script was stopped midway
+/ghost/master/devkit-balloon-*/
+
+# working files of the author (shell sources, notes, scripts); not shipped
+/.workspace/
+/scripts/
+/package.json

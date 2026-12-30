@@ -1,0 +1,12 @@
+//meta info
+type,ghost
+name,バー「ムーンリット」 - 夜宵町往来
+uuid,UoGOWZXGGxhG44T71Kf4vg==
+sakura.name,バーテンダーのジェット
+kero.name,静かな空気
+has_terms,0
+craftman,ろすえん
+craftmanurl,https://lnx.flop.jp/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/Jet_the_bartender_at_BAR_Moonlit/main/
+languages,Japanese
+tags,all-ages,original,male,non-human,personification,slice-of-life,healing,romance

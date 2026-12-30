@@ -1,0 +1,7 @@
+charset,UTF-8
+type,ghost
+name,バー「ムーンリット」 - 夜宵町往来
+directory,Jet_the_bartender_at_BAR_Moonlit
+
+refresh,1
+refreshundeletemask,satori_savedata.txt

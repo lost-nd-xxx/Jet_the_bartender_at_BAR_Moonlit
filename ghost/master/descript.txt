@@ -1,0 +1,21 @@
+charset,UTF-8
+
+craftman,lost_nd_xxx
+craftmanw,ろすえん
+craftmanurl,https://lnx.flop.jp/
+
+name,バー「ムーンリット」 - 夜宵町往来
+type,ghost
+
+sakura.name,バーテンダーのジェット
+kero.name,静かな空気
+
+icon,icon.ico
+shiori,satori.dll
+
+readme,readme.md
+readme.charset,UTF-8
+
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/Jet_the_bartender_at_BAR_Moonlit/main/
+metainfo,https://raw.githubusercontent.com/lost-nd-xxx/Jet_the_bartender_at_BAR_Moonlit/main/.ukagaka/
+githubrepo,https://github.com/lost-nd-xxx/Jet_the_bartender_at_BAR_Moonlit

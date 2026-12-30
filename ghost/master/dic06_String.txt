@@ -1,0 +1,36 @@
+
+＠username
+（ユーザ名）
+
+
+
+＃--------------------------------
+＃右クリックメニューの項目を有効にするかどうか
+
+＠recommendrootbutton.visible
+0
+
+
+
+＃--------------------------------
+＃右クリックメニューの項目のラベル
+
+＠sakura.portalbuttoncaption
+配布元/連絡先/更新履歴
+
+
+
+＃--------------------------------
+＃　URL一覧
+＃　１行目がサイト名
+＃　２行目がジャンプ先URL
+＃　３行目がバナーURL（無ければ空行。会話文を書くときは、空行でも省略しない）
+＃　４行目以降はジャンプ時に表示される会話文（省略可）
+
+＊sakura.portalsites
+配布元 / 連絡先
+https://lnx.flop.jp/
+
+＊sakura.portalsites
+更新履歴
+https://github.com/lost-nd-xxx/Jet_the_bartender_at_BAR_Moonlit/releases
