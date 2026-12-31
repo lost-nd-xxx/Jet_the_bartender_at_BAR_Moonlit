@@ -5,10 +5,52 @@ descript
 version,1
 }
 
+//当たり判定の上のカーソル
+//  手とグラス：乗せると開いた手、押すと握った手
+//  ピン：指差し
+//  顔：矢印のまま
+sakura.cursor
+{
+//乗せたとき
+mouseup0,Hand_Idle,system:hand
+mouseup1,Hand_Wipe,system:hand
+mouseup2,Hand_Serve,system:hand
+mouseup3,Glass_Wipe,system:hand
+mouseup4,Glass_Serve,system:hand
+mouseup5,Pin,system:finger
+mouseup6,face,system:arrow
+//押したとき
+mousedown0,Hand_Idle,system:grip
+mousedown1,Hand_Wipe,system:grip
+mousedown2,Hand_Serve,system:grip
+mousedown3,Glass_Wipe,system:grip
+mousedown4,Glass_Serve,system:grip
+mousedown5,Pin,system:finger
+mousedown6,face,system:arrow
+//しばらく動かさないとき（指定しないと矢印に戻る）
+mousehover0,Hand_Idle,system:hand
+mousehover1,Hand_Wipe,system:hand
+mousehover2,Hand_Serve,system:hand
+mousehover3,Glass_Wipe,system:hand
+mousehover4,Glass_Serve,system:hand
+mousehover5,Pin,system:finger
+mousehover6,face,system:arrow
+//ホイールを回したとき（指定しないと矢印に戻る）
+mousewheel0,Hand_Idle,system:hand
+mousewheel1,Hand_Wipe,system:hand
+mousewheel2,Hand_Serve,system:hand
+mousewheel3,Glass_Wipe,system:hand
+mousewheel4,Glass_Serve,system:hand
+mousewheel5,Pin,system:finger
+mousewheel6,face,system:arrow
+}
+
 surface0,100-111
 {
 //ベース
 element0,base,surface0.png,0,0
+//バックログ（発言履歴）の顔の切り出し用の当たり判定。触っても反応させない
+collisionex0,face,rect,180,95,272,195
 //体・腕の差分
 //初期ポーズ
 animation1000.interval,bind
